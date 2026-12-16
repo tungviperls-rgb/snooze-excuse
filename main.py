@@ -10,14 +10,21 @@ import stat
 from pathlib import Path
 
 ENTRY = (
-    "My boss gets eight hours of me; my blanket asked for nine more "
-    "minutes and made a better offer."
+    "My 6 a.m. workout plan died at 6:01; I hit snooze to attend "
+    "its funeral in my pajamas."
 )
 
 
 def main() -> None:
     # Fail loudly instead of writing an entry the gate would reject.
-    if not ENTRY or "\n" in ENTRY or len(ENTRY) > 120:
+    # Check byte length as well as character length, so a future edit
+    # with multi-byte punctuation cannot slip past a byte-counted gate.
+    if (
+        not ENTRY
+        or "\n" in ENTRY
+        or len(ENTRY) > 120
+        or len(ENTRY.encode("utf-8")) > 120
+    ):
         raise ValueError("entry must be one non-empty line of at most 120 characters")
 
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")

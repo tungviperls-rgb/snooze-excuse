@@ -8,6 +8,8 @@ A deterministic, standard-library-only Python program that writes one
 funny excuse for hitting snooze one more time — a single line of at most
 120 characters — to `entry.txt` in the output directory.
 
+Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582
+
 ## Run
 
 ```sh
