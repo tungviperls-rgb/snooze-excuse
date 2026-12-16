@@ -2,27 +2,13 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/tungviperls-rgb/snooze-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/tungviperls-rgb/snooze-excuse/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582)
 
-# The Funniest One-Line Excuse for Hitting Snooze
+# Snooze Excuse
 
-A deterministic, standard-library-only Python program that writes one
-funny excuse for hitting snooze one more time — a single line of at most
-120 characters — to `entry.txt` in the output directory.
+A tiny Python program that delivers my entry for the make.fun "funniest
+one-line excuse" bounty: a workout plan that died one minute after it was
+supposed to start, and a mourner who showed up to the funeral still wearing
+pajamas. Running `main.py` checks the line against the 120-character gate,
+writes it to `entry.txt` in the folder named by `MAKEFUN_OUTPUT_DIR` (or
+`/output` when that variable is unset), and echoes it to stdout.
 
-Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582
-
-## Run
-
-```sh
-python3 main.py
-```
-
-The output directory is taken from the `MAKEFUN_OUTPUT_DIR` environment
-variable and defaults to `/output`. The entry is written to
-`entry.txt` inside that directory (mode 0644) and also printed to stdout.
-
-## Files
-
-- `main.py` — the entry program.
-- `README.md` — this file.
-- `LICENSE` — MIT license.
-- `.makefun/owner.json` — make.fun owner wallet declaration.
+Contest page: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582
